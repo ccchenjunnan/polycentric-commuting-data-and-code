@@ -1,0 +1,20 @@
+﻿Field,Variable,Calculation method,Unit
+city,City identifier,Identifier combining prefecture and analytical city or county.,text
+center_count,Employment center count,Number of identified employment centers in the city.,count
+center_density_per_100km2,Employment center density,Number of employment centers per 100 km² of built-up area.,centers/100 km²
+spatial_dispersion,Spatial dispersion,Mean pairwise distance between centers divided by its Monte Carlo expectation.,unitless
+size_balance_inverse_abs_slope,Size balance,Reciprocal of the absolute log–log rank–size slope of center employment.,unitless
+urban_area_100km2,Urban area,Total area within the GUB-defined built-up boundaries.,100 km²
+urban_compactness,Urban compactness,Polsby–Popper index: 4π × area / perimeter².,unitless
+bridge_density_km_per_km2,Bridge density,Total bridge length divided by built-up area.,km/km²
+intersection_density_per_km2,Intersection density,Number of road intersections divided by built-up area.,count/km²
+road_density_km_per_km2,Road density,Total road length divided by built-up area.,km/km²
+metro_station_density_per_km2,Metro station density,Number of metro stations divided by built-up area.,count/km²
+bus_stop_density_per_km2,Bus stop density,Number of bus stops divided by built-up area.,count/km²
+GDP_per_capita_10k_CNY,GDP per capita,Total GDP divided by population from the Seventh National Population Census of China (2020).,"10,000 CNY/person"
+population_density_10k_per_km2,Population density,Population divided by the corresponding land area.,"10,000 people/km²"
+residential_dispersion_norm,Residential dispersion,"Resident-weighted mean distance to the residential centroid, divided by the square root of built-up area.",unitless
+road_mean_km,Road-network commuting distance,Mean one-way shortest road-network distance between home and work.,km
+census_population,Census population,Population from the Seventh National Population Census of China (2020).,people
+baseline_daily_tCO2,Baseline commuting emissions,Population-expanded daily round-trip commuting emissions under the observed transport-mode and vehicle composition.,t CO₂/day
+gasoline_only_daily_tCO2,Gasoline-only commuting emissions,"Daily commuting emissions assuming that battery electric vehicles (BEVs) and hybrid electric vehicles (HEVs) are replaced by gasoline cars, with travel distances and other transport-mode shares unchanged.",t CO₂/day
